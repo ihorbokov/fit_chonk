@@ -66,7 +66,3 @@ flutter run
 - `lib/game/scene.dart` positions the cat and box and draws the landing effects.
 - `lib/game/room.dart` and `lib/game/box.dart` render the lighting and box designs.
 - `lib/play_screen.dart` contains the Flutter controls and feedback.
-
-Fredoka is bundled under the SIL Open Font License in
-`assets/fonts/OFL.txt`. Release signing is not configured.
-# fit_chonk
